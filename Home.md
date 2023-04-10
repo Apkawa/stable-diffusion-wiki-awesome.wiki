@@ -6,3 +6,4 @@
 * [Очень подробный гайд по апскейлу от анона](https://rentry.org/sd__upscale)
 * [ещё один гайд по апскейлу в Automatic](https://rentry.org/SD_upscale)
 * [Много ссылок. База данных по сбору и генерации контента (промпты, модели, обучение etc)](https://rentry.org/sdgoldmine)
+
