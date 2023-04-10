@@ -5,4 +5,4 @@
 * [Текстуальная инверсия и Dreambooth SD Optimised](https://teletype.in/@stablediffusion/dreambooth_textual-inversion)
 * [Очень подробный гайд по апскейлу от анона](https://rentry.org/sd__upscale)
 * [ещё один гайд по апскейлу в Automatic](https://rentry.org/SD_upscale)
-* https://rentry.org/sdgoldmine - Много ссылок. База данных по сбору и генерации контента (промпты, модели, обучение etc)
+* [Много ссылок. База данных по сбору и генерации контента (промпты, модели, обучение etc)](https://rentry.org/sdgoldmine)
