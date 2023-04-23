@@ -76,6 +76,15 @@ Negative prompt: flat color, flat shading, lowres, bad anatomy, bad hands, blurr
 Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2702640262, Size: 512x704, Model hash: f57b21e57b, Model: revAnimated_v121, Clip skip: 2, ENSD: 31337
 ```
 
+Так же похоже что позволяет успешно комбинировать несколько концептов в одной картине
+
+![image](https://user-images.githubusercontent.com/16043/233862468-87242166-0795-4adc-8f37-fcd39e46faea.png)
+```
+detailed illustration, northern lights AND crescent moon AND (owl:1.4), front, night sky, ((boken))
+Negative prompt: flat color, flat shading, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly, old, deformed, amateur drawing, odd, adult, breasts, makeup, piercing,, bad-hands-5, ng_deepnegative_v1_75t, EasyNegative
+Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3489481529, Size: 512x704, Model hash: f57b21e57b, Model: revAnimated_v121, Clip skip: 2, ENSD: 31337
+```
+
 # Ссылки
 
 * [A1111 Features](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features) - самая главный документ - фичи автоматика, отвечает на все вопросы по промптам. Читаем до просветления.
