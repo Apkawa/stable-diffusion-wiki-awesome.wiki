@@ -17,4 +17,4 @@
 * [libraire.ai](https://libraire.ai/)  
 * [promptart.labml.ai](https://promptart.labml.ai/feed)
 * [prompthero.com](https://prompthero.com/)
-* [на reddit](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
+* [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
