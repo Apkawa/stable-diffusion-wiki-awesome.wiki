@@ -18,3 +18,8 @@
 * [promptart.labml.ai](https://promptart.labml.ai/feed)
 * [prompthero.com](https://prompthero.com/)
 * [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
+
+
+## Списки нейронок
+
+* [ai-collection/ai-collection](https://github.com/ai-collection/ai-collection/blob/main/README.ru.md)
