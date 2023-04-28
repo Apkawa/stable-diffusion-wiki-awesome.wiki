@@ -8,6 +8,11 @@
 * [ещё один гайд по апскейлу в Automatic](https://rentry.org/SD_upscale)
 * [Много ссылок. База данных по сбору и генерации контента (промпты, модели, обучение etc)](https://rentry.org/sdgoldmine)
 
+## Книжки
+
+* [Stable Diffusion Prompt Book From OpenArt 11-13.pdf](https://cdn.openart.ai/assets/Stable%20Diffusion%20Prompt%20Book%20From%20OpenArt%2011-13.pdf)
+
+
 ## Сайты с галереей промптов
 
 * https://majinai.art/ - можно фильтровать в разрезе конкретной модели
