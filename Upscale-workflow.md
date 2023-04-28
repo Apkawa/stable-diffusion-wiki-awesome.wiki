@@ -1,6 +1,6 @@
-# Методы апскейла, их сравнение и анализ
+Небольшой тест методов апскейла, их сравнение и анализ
 
-За основу возьмем, допустим такой промпт
+За основу возьмем, допустим, такой промпт:
 
 ```
 detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
@@ -35,8 +35,9 @@ Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative
 
 # Методики апскейла
 
-Сравнение самих апскейлеров пока выходит за рамки этой статьи, за основу возьмем `R-ESRGAN General WDN 4xV3`
+Сравнение самих алгоритмов апскейлеров выходит за рамки этой статьи, за основу возьмем `R-ESRGAN General WDN 4xV3`.
 
+Про алгоритмы можете почитать в [SD upscale от анона][1].
 
 
 ## [SD upscale](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#stable-diffusion-upscale)
@@ -77,11 +78,71 @@ Torch active/reserved: 3122/3782 MiB, Sys VRAM: 5492/5938 MiB (92.49%)
 
 ![image](https://user-images.githubusercontent.com/16043/235110573-c23311bd-3db1-4a7a-8cbf-682ef52a4542.png)
 
+Сделали первый прогон, увеличили с  1056x768 до 2112×1536
+
+<details>
+<summary>SPOILER</summary>
+
+![image](https://user-images.githubusercontent.com/16043/235112915-6dc792f7-af8c-4a03-aace-00df55651615.png)
+
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1224271748, Size: 2112x1536, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, Ultimate SD upscale upscaler: R-ESRGAN General WDN 4xV3, Ultimate SD upscale tile_width: 512, Ultimate SD upscale tile_height: 512, Ultimate SD upscale mask_blur: 8, Ultimate SD upscale padding: 32, Noise multiplier: 1.05
+
+Time taken: 4m 1.64s
+
+Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4362/5938 MiB (73.46%)
+```
+</details>
+
+Уже с первого прохода начинают лезть ухи вместо цветов. Это дело называют гостами.
+Нужно либо уменьшать денойз, либо менять промпт
+
+![image](https://user-images.githubusercontent.com/16043/235113359-0af046c8-40d5-4c9b-a5a4-f3df38dac3c0.png)
+
+Попытаемся увеличить еще раз в 2 раза. Остальные параметры и промпт не трогаем
+
+c 2112×1536 до 4000×2909
+<details>
+<summary>SPOILER</summary>
+
+![00002-1224271748 0](https://user-images.githubusercontent.com/16043/235117225-128c257c-15b8-48d9-bc7a-8b79275dde8c.jpg)
+
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1224271748, Size: 4224x3072, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, Ultimate SD upscale upscaler: R-ESRGAN General WDN 4xV3, Ultimate SD upscale tile_width: 512, Ultimate SD upscale tile_height: 512, Ultimate SD upscale mask_blur: 8, Ultimate SD upscale padding: 32, Noise multiplier: 1.05
+
+Time taken: 15m 2.23s
+
+Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
+```
+</details>
+
+Картинка превращается в игру - найди лису. Провал.
+
+Пробуем заново, но меняем промпт на `detailed illustration, detailed face and eyes, masterpiece, best quality, highres, extremely detailed 8k wallpaper, very clear`, негатив оставляем таким же.
+
+
+<details>
+<summary>SPOILER</summary>
+
+Первый проход. Гостов поменьше, но удаленные клумбы пытаются во что то превратиться, и руки тоже меняют положение.
+
+![image](https://user-images.githubusercontent.com/16043/235119388-c555cd46-88d3-4b32-b62d-a4223cea4e52.png)
+
+Второй проход
+</details>
+
 
 # Links
 
-* [Основной гайд по апскейлу в Automatic](https://rentry.org/SD_upscale)
-* [Очень подробный гайд по апскейлу от анона](https://rentry.org/sd__upscale)
+* [Основной гайд по апскейлу в Automatic][1]
+* [Очень подробный гайд по апскейлу от анона][2]
+
+[1]: https://rentry.org/SD_upscale
+[2]: https://rentry.org/sd__upscale
 
 
 <!--
