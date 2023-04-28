@@ -39,6 +39,7 @@ Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative
 
 Про алгоритмы можете почитать в [SD upscale от анона][1].
 
+`Denoising strength` везде выбираем в `0.4` для того чтобы добавить больше деталей и исправить руки. 
 
 ## [SD upscale]
 
@@ -121,7 +122,7 @@ Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
 ```
 </details>
 
-Картинка превращается в игру - найди лису. Провал.
+Картинка превращается в игру - найди лису. Провал. Дальнейший апскейл вижу нецелесообразным
 
 Пробуем заново, но меняем промпт на `detailed illustration, detailed face and eyes, masterpiece, best quality, highres, extremely detailed 8k wallpaper, very clear`, негатив оставляем таким же.
 
@@ -141,7 +142,7 @@ Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
 
 Крипота все равно лезет. В общем этот метод нужно уметь готовить, сходу получается весьма странно.
 
-### [Tiled Diffusion]
+## [Tiled Diffusion]
 
 Основной хинт с Tiled Vae в том что когда нажимаем Generate, в первый раз случится ошибка с OOM, но нужно нажать еще раз, и тогда подключится расширение и пойдет работа.
 
@@ -178,7 +179,7 @@ Torch active/reserved: 423/526 MiB, Sys VRAM: 5700/5938 MiB (95.99%)
 
 
 
-### [SD upscale] + [Tiled Vae][Tiled Diffusion]
+## [SD upscale] + [Tiled Vae][Tiled Diffusion]
 
 Пробуем увеличить второй проход, где на предыдущем шаге получили OOM, но включаем расширение [Tiled Vae][Tiled Diffusion]
 
