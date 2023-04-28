@@ -10,6 +10,7 @@ Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1224271748, Size: 704x5
 Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
 ```
 ![image](https://user-images.githubusercontent.com/16043/235101010-8374c249-5ef4-46ac-b3d5-3a2ac5c09af0.png)
+
 Нужно сделать довольно много деталей и вот это все. Сейчас изображение 704x512
 
 Все тесты проводятся на 3060 6Gb ноутбучной видеокарте.
@@ -169,9 +170,21 @@ Torch active/reserved: 423/522 MiB, Sys VRAM: 5674/5938 MiB (95.55%)
 
 Второй прогон c 2112×1536 до 4000×2909
 
+![00009-1224271748](https://user-images.githubusercontent.com/16043/235149800-c88e09d2-0be0-4b30-b632-a5cf0238cc7c.jpg)
+
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1224271748, Size: 4224x3072, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, Tiled Diffusion upscaler: R-ESRGAN General WDN 4xV3, Tiled Diffusion scale factor: 2, Tiled Diffusion: "{'Method': 'MultiDiffusion', 'Latent tile width': 96, 'Latent tile height': 96, 'Overlap': 48, 'Tile batch size': 4, 'Upscaler': 'R-ESRGAN General WDN 4xV3', 'Scale factor': 2, 'Keep input size': True}", Noise multiplier: 1.05
+
+Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
+
+Time taken: 30m 34.41s
+
+Torch active/reserved: 670/1406 MiB, Sys VRAM: 5772/5938 MiB (97.2%)
+```
 
 </details>
-
 
 
 
@@ -225,24 +238,26 @@ UPD: полтора часа генерировать. Нафиг, в друго
 
 ## Потраченое время
 
-| Метод апскейла        | 1 проход  | 2 проход   | 
-|-----------------------|-----------|------------|
-| [SD upscale]          | 8m 7.18s  | -          |
-| [Ultimate SD Upscale] | 4m 1.64s  | 15m 2.23s  |
-| [Tiled Diffusion]     | 7m 15.70s | 33m 35.68s |
 
+| Метод апскейла                      | 1 проход  | 2 проход   | 
+|-------------------------------------|-----------|------------|
+| [SD upscale]                        | 8m 7.18s  | -          |
+| [Ultimate SD Upscale]               | 4m 1.64s  | 15m 2.23s  |
+| [Tiled Diffusion]                   | 6m 40.00s | 30m 34.41s |
+| [Tiled Diffusion] + Noise Inversion | 7m 15.70s | 33m 35.68s |
 
 ## Сравнение
 
-[SD vs Ultimate SD vs Tiled Diffusion 2x upscale](https://imgsli.com/MTc0MjE1)
+[2x upscale 4 methods compare](https://imgsli.com/MTc0MjE1)
 
-[Ultimate SD vs Tiled Diffusion 4x upscale](https://imgsli.com/MTc0MjEz)
+[Ultimate SD vs Tiled Diffusion vs Tiled Diffusion Noise Inversion 4x upscale](https://imgsli.com/MTc0MjQx)
 
 ## Выводы
 
 * [SD upscale] хорош для 2х апскейла, исправляет руки и детали, боярам можно и дальше апскейлить.
-* [Ultimate SD Upscale] нужно уметь готовить, скорее всего денойз нужно ставить в `0.3`. Работает в 2 раза быстрее.
-* [Tiled Diffusion] имеет свои плюсы и минусы, стилистика изображения полностью меняется.
+* [Ultimate SD Upscale] нужно уметь готовить, скорее всего денойз нужно ставить в `0.3`. Работает в 2 раза быстрее, но сильно перерисовывает детали
+* [Tiled Diffusion] работает практически так же как SD Upscale, хорошо сохраняет исходные детали. Хорошо фиксит руки.
+* [Tiled Diffusion Noise Inversion] меняет общую стилистику изображения в сторону упрощения цветов и текстур, может слегка поменять композицию
 
 # Links
 
