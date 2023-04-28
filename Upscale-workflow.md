@@ -10,12 +10,11 @@ Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1224271748, Size: 704x5
 Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
 ```
 ![image](https://user-images.githubusercontent.com/16043/235101010-8374c249-5ef4-46ac-b3d5-3a2ac5c09af0.png)
-
-Довольно много деталей и вот это все. Сейчас изображение 704x512
+Нужно сделать довольно много деталей и вот это все. Сейчас изображение 704x512
 
 Все тесты проводятся на 3060 6Gb ноутбучной видеокарте.
 
-# Hires. fix
+# Hires. fix в txt2img
 
 Перед всеми остальными апскейлами базово нужно сначала сделать фикс хайреза.
 
@@ -31,9 +30,9 @@ Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative
 ![image](https://user-images.githubusercontent.com/16043/235103559-f82f3dd8-aac6-4b57-a296-0b0ed19fffe9.png)
 </details>
 
-Картинку прожимаем в img2img
+Картинку отправляем в img2img со всеми промптами
 
-# Методики апскейла
+# Методы апскейла
 
 Сравнение самих алгоритмов апскейлеров выходит за рамки этой статьи, за основу возьмем `R-ESRGAN General WDN 4xV3`.
 
@@ -170,10 +169,18 @@ Torch active/reserved: 423/526 MiB, Sys VRAM: 5700/5938 MiB (95.99%)
 
 Второй прогон c 2112×1536 до 4000×2909
 
+![00007-1224271748](https://user-images.githubusercontent.com/16043/235135690-a97f40ad-10ae-4393-8bc7-a4263130b4d0.jpg)
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: Euler, CFG scale: 7, Seed: 1224271748, Size: 4224x3072, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, Tiled Diffusion upscaler: R-ESRGAN General WDN 4xV3, Tiled Diffusion scale factor: 2, Tiled Diffusion: "{'Method': 'MultiDiffusion', 'Latent tile width': 96, 'Latent tile height': 96, 'Overlap': 48, 'Tile batch size': 4, 'Upscaler': 'R-ESRGAN General WDN 4xV3', 'Scale factor': 2, 'Keep input size': True, 'Noise inverse': True, 'Steps': 10, 'Retouch': 1, 'Renoise strength': 1, 'Kernel size': 64}", Noise multiplier: 1.05
 
-Третий прогон с 4000×2909 до 8000×5818
+Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
 
-..
+Time taken: 33m 35.68s
+
+Torch active/reserved: 674/1414 MiB, Sys VRAM: 5758/5938 MiB (96.97%)
+```
 </details>
 
 
@@ -189,6 +196,15 @@ Torch active/reserved: 423/526 MiB, Sys VRAM: 5700/5938 MiB (95.99%)
 
 UPD: полтора часа генерировать. Нафиг, в другой раз
 
+# Итого
+
+| Метод апскейла  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+
 # Links
 
 * [Основной гайд по апскейлу в Automatic][1]
@@ -197,6 +213,7 @@ UPD: полтора часа генерировать. Нафиг, в друго
 [1]: https://rentry.org/SD_upscale
 [2]: https://rentry.org/sd__upscale
 [SD upscale]: https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#stable-diffusion-upscale
+[Ultimate SD Upscale]: https://github.com/Coyote-A/ultimate-upscale-for-automatic1111
 [Tiled Diffusion]: https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111
 
 <!--
