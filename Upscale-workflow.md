@@ -148,7 +148,29 @@ Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
 ![image](https://user-images.githubusercontent.com/16043/235127615-c0ef5d08-196c-4502-a85c-39d27cbf9cc2.png)
 
 
+<details>
+<summary>SPOILER</summary>
 
+![image](https://user-images.githubusercontent.com/16043/235142990-2d9c30b8-2233-480d-a431-0a55d6424fc7.png)
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1224271748, Size: 2112x1536, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, Tiled Diffusion upscaler: R-ESRGAN General WDN 4xV3, Tiled Diffusion scale factor: 2, Tiled Diffusion: "{'Method': 'MultiDiffusion', 'Latent tile width': 96, 'Latent tile height': 96, 'Overlap': 48, 'Tile batch size': 4, 'Upscaler': 'R-ESRGAN General WDN 4xV3', 'Scale factor': 2, 'Keep input size': True}", Noise multiplier: 1.05
+
+
+Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
+
+Time taken: 6m 40.00s
+
+Torch active/reserved: 423/522 MiB, Sys VRAM: 5674/5938 MiB (95.55%)
+```
+</details>
+
+
+
+
+
+### Noise Inversion
 <details>
 <summary>SPOILER</summary>
 
@@ -182,8 +204,6 @@ Time taken: 33m 35.68s
 Torch active/reserved: 674/1414 MiB, Sys VRAM: 5758/5938 MiB (96.97%)
 ```
 </details>
-
-
 
 
 ## [SD upscale] + [Tiled Vae][Tiled Diffusion]
