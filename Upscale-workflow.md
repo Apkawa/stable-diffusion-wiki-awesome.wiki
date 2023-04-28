@@ -198,12 +198,26 @@ UPD: полтора часа генерировать. Нафиг, в друго
 
 # Итого
 
-| Метод апскейла  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+## Потраченое время
+
+| Метод апскейла        | 1 проход  | 2 проход   | 
+|-----------------------|-----------|------------|
+| [SD upscale]          | 8m 7.18s  | -          |
+| [Ultimate SD Upscale] | 4m 1.64s  | 15m 2.23s  |
+| [Tiled Diffusion]     | 7m 15.70s | 33m 35.68s |
 
 
+## Сравнение
+
+[SD vs Ultimate SD vs Tiled Diffusion 2x upscale](https://imgsli.com/MTc0MjE1)
+
+[Ultimate SD vs Tiled Diffusion 4x upscale](https://imgsli.com/MTc0MjEz)
+
+## Выводы
+
+* [SD upscale] хорош для 2х апскейла, исправляет руки и детали, боярам можно и дальше апскейлить.
+* [Ultimate SD Upscale] нужно уметь готовить, скорее всего денойз нужно ставить в `0.3`. Работает в 2 раза быстрее.
+* [Tiled Diffusion] имеет свои плюсы и минусы, стилистика изображения полностью меняется.
 
 # Links
 
