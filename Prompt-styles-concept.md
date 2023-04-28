@@ -5,7 +5,13 @@
 ## Figures
 
 Про все типы фигурок можно почитать в [types anime figures 1] и [types anime figures 2]
- 
+
+<details>
+<summary>SPOILER</summary>
+
+
+
+
 * `3d model, figure,character doll` - рисует в стиле кукол 
  
 ![image](https://user-images.githubusercontent.com/16043/235220907-618a82e8-64a1-4a0c-aef9-596ff3e0587e.png)
@@ -75,6 +81,7 @@ shy, [[[smile]]],
 Negative prompt: flat color, flat shading, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly, old, deformed, amateur drawing, odd, adult, breasts, makeup, piercing, monochrome,
 Steps: 25, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2870908314, Size: 704x512, Model hash: f57b21e57b, Model: revAnimated_v121, Clip skip: 2, ENSD: 31337
 ```
+</details>
 
 Остальные типы фигур зависят от модели и лоры. Для специализированных типов возможно придется дообучать, например про `garage kits` модели могут не знать
 
