@@ -40,7 +40,7 @@ Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative
 Про алгоритмы можете почитать в [SD upscale от анона][1].
 
 
-## [SD upscale](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#stable-diffusion-upscale)
+## [SD upscale]
 
 Стандартный скрипт апскейла который уже есть  в A1111
 
@@ -65,6 +65,7 @@ Time taken: 8m 7.18s
 Torch active/reserved: 3122/3782 MiB, Sys VRAM: 5492/5938 MiB (92.49%)
 ```
 </details>
+
 Вроде гостов нет.
 Отправляем то же изображение обратно в img2img, все остальные параметры без изменений.
 Получаем ошибку `OutOfMemoryError: CUDA out of memory. `. Упс. 
@@ -133,8 +134,59 @@ Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
 ![image](https://user-images.githubusercontent.com/16043/235119388-c555cd46-88d3-4b32-b62d-a4223cea4e52.png)
 
 Второй проход
+
+![00005-1224271748 0](https://user-images.githubusercontent.com/16043/235122723-7927a6a5-bff9-4cda-8dd1-2421d4b7fde6.jpg)
+
 </details>
 
+Крипота все равно лезет. В общем этот метод нужно уметь готовить, сходу получается весьма странно.
+
+### [Tiled Diffusion]
+
+Основной хинт с Tiled Vae в том что когда нажимаем Generate, в первый раз случится ошибка с OOM, но нужно нажать еще раз, и тогда подключится расширение и пойдет работа.
+
+![image](https://user-images.githubusercontent.com/16043/235127615-c0ef5d08-196c-4502-a85c-39d27cbf9cc2.png)
+
+
+
+<details>
+<summary>SPOILER</summary>
+
+Первый прогон, увеличили с 1056x768 до 2112×1536
+
+![image](https://user-images.githubusercontent.com/16043/235128847-2b813b31-78fb-4203-82a1-7ea38fe4cb4e.png)
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: Euler, CFG scale: 7, Seed: 1224271748, Size: 2112x1536, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, Tiled Diffusion upscaler: R-ESRGAN General WDN 4xV3, Tiled Diffusion scale factor: 2, Tiled Diffusion: "{'Method': 'MultiDiffusion', 'Latent tile width': 96, 'Latent tile height': 96, 'Overlap': 48, 'Tile batch size': 4, 'Upscaler': 'R-ESRGAN General WDN 4xV3', 'Scale factor': 2, 'Keep input size': True, 'Noise inverse': True, 'Steps': 10, 'Retouch': 1, 'Renoise strength': 1, 'Kernel size': 64}", Noise multiplier: 1.05
+
+Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
+
+Time taken: 7m 15.70s
+
+Torch active/reserved: 423/526 MiB, Sys VRAM: 5700/5938 MiB (95.99%)
+```
+
+Второй прогон c 2112×1536 до 4000×2909
+
+
+Третий прогон с 4000×2909 до 8000×5818
+
+..
+</details>
+
+
+
+
+### [SD upscale] + [Tiled Vae][Tiled Diffusion]
+
+Пробуем увеличить второй проход, где на предыдущем шаге получили OOM, но включаем расширение [Tiled Vae][Tiled Diffusion]
+
+![image](https://user-images.githubusercontent.com/16043/235123595-70521b03-4966-4945-9a47-a9e6212772a3.png)
+
+Основной хинт в том что когда нажимаем Generate, в первый раз случится ошибка с OOM, но нужно нажать еще раз, и тогда подключится расширение и пойдет работа
+
+UPD: полтора часа генерировать. Нафиг, в другой раз
 
 # Links
 
@@ -143,7 +195,8 @@ Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
 
 [1]: https://rentry.org/SD_upscale
 [2]: https://rentry.org/sd__upscale
-
+[SD upscale]: https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#stable-diffusion-upscale
+[Tiled Diffusion]: https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111
 
 <!--
 
