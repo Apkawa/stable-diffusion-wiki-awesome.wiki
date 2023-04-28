@@ -147,9 +147,11 @@ Torch active/reserved: 2538/2698 MiB, Sys VRAM: 4370/5938 MiB (73.59%)
 
 ![image](https://user-images.githubusercontent.com/16043/235127615-c0ef5d08-196c-4502-a85c-39d27cbf9cc2.png)
 
+### Without Noise Inversion
 
 <details>
 <summary>SPOILER</summary>
+Первый прогон, увеличили с 1056x768 до 2112×1536
 
 ![image](https://user-images.githubusercontent.com/16043/235142990-2d9c30b8-2233-480d-a431-0a55d6424fc7.png)
 ```
@@ -164,8 +166,11 @@ Time taken: 6m 40.00s
 
 Torch active/reserved: 423/522 MiB, Sys VRAM: 5674/5938 MiB (95.55%)
 ```
-</details>
 
+Второй прогон c 2112×1536 до 4000×2909
+
+
+</details>
 
 
 
