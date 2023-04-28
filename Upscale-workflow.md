@@ -47,11 +47,36 @@ Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative
 
 В img2img выбран `Denoising strength: 0.4`
 
+Сделали первый прогон, увеличили с  1056x768 до 2112×1536
+
 <details>
 <summary>SPOILER</summary>
 
+![image](https://user-images.githubusercontent.com/16043/235108111-d29d05e0-821b-42fc-982a-f888e6e65f2c.png)
 
+```
+detailed illustration, detailed face and eyes,landscape, [fox|1girl, fox ears, fox tail, large breasts, police uniform] full body, village street,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative, lowres, bad anatomy, bad hands, blurry, error, missing fingers, extra digit, fewer digits, (watermark, signature), ((cropped head)), worst quality, low quality, normal quality, jpeg artifacts, censorship, ugly
+Steps: 50, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2757604515, Size: 1056x768, Model hash: 61e23e57ea, Model: mixProV4_v4, Denoising strength: 0.4, Clip skip: 2, ENSD: 31337, SD upscale overlap: 64, SD upscale upscaler: R-ESRGAN General WDN 4xV3, Noise multiplier: 1.05
+
+Time taken: 8m 7.18s
+
+Torch active/reserved: 3122/3782 MiB, Sys VRAM: 5492/5938 MiB (92.49%)
+```
 </details>
+Вроде гостов нет.
+Отправляем то же изображение обратно в img2img, все остальные параметры без изменений.
+Получаем ошибку `OutOfMemoryError: CUDA out of memory. `. Упс. 
+
+На этом апскейл заканчивается, даже если выставить scale factor в 1.1
+
+## [Ultimate SD Upscale](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111)
+
+Сторонний скрипт апскейлера. Изображение то же самое. 
+В img2img выбран `Denoising strength: 0.4`
+
+![image](https://user-images.githubusercontent.com/16043/235110573-c23311bd-3db1-4a7a-8cbf-682ef52a4542.png)
+
 
 # Links
 
