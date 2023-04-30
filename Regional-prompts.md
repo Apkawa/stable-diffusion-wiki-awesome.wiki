@@ -63,6 +63,7 @@ white cat cat with (yellow eyes:1.2),
 * Картинка получается несколько размытой чем обычно
 
 
+
 # [Latent Couple (stable-diffusion-webui-two-shot)](https://github.com/ashen-sensored/stable-diffusion-webui-two-shot)
 
 ![image](https://user-images.githubusercontent.com/16043/234930448-5837102d-aad6-41f6-a6c1-f838d7bdf265.png)
@@ -85,6 +86,46 @@ AND white cat cat with (yellow eyes:1.2)
 Минусы
 
 * Иногда глючат маски промптов, создается лишняя
-* Непонятно как работает вкладка `Rectangular`
+* вкладка `Rectangular` настолько укуренная что для этого был создан вот этот хелпер http://badnoise.net/latentcoupleregionmapper/
 * Работает не на всех моделях, на некоторых вообще без изменений бывает. Рабочий вариант получился на mixProV4
+
+# `split screen` / `split theme`
+
+Возникла задумка сделать бинарного персонажа, например ангела и демона в одном лице. Рефы [split_theme](https://danbooru.donmai.us/posts?tags=split_theme&z=5)
+
+Перепробовав все модели и промпты у меня получилось следующее:
+
+![image](https://user-images.githubusercontent.com/16043/235367571-4e452e06-7414-44d9-9c69-557ab833f416.png)
+
+```
+ink, sketch, ray tracing, diffuse reflections, manga, detailed face and eyes, 1girl, solo, navel piercing, panties, shy, [[smile]], full body portrait, wings, long hair, looking at viewer, standing,
+AND white skin, white hair, angel wings, white wears, star halo, heaven sun cloud background, light theme
+AND black skin, black hair, demon wings, black wears, demon halo, hell lava background, dark theme
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t, EasyNegative
+Steps: 25, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1184485094, Size: 512x704, Model hash: 30953ab0de, Model: meinamix_meinaV8, Clip skip: 2, ENSD: 31337
+
+Used embeddings: bad-hands-5 [10ca], ng_deepnegative_v1_75t [1a3e], EasyNegative [119b]
+```
+
+Создает идеально четкую линию разграничения, настолько четкую что даже приходится немного ослаблять влияние регионов
+
+Основное рабочее комбо - `meinamix_meinaV8` + `Latent Couple`. Настройки почему то не попадают в метуинфу картинки, так что скрин:
+
+![image](https://user-images.githubusercontent.com/16043/235368329-0d6cc884-7819-4ed1-a08e-97bcf0a0ddf4.png)
+
+Если поиграться с весами и промптом можно сделать более спокойный вариант:
+
+<details>
+<summary>SPOILER</summary>
+
+![image](https://user-images.githubusercontent.com/16043/235369016-613cb5c8-3072-43d9-b810-3f07299461bc.png)
+
+```
+ink, sketch, ray tracing, diffuse reflections, manga, detailed face and eyes, 1girl, solo, navel piercing, panties, shy, [[smile]], full body portrait, wings, long hair, looking at viewer, standing,
+AND heaven sun cloud  background, angel wings, star halo, white hair, white wear,
+AND hell  lava background, dark skin, daemon skin,  demon wings, demon halo, black hair, black wear,
+Negative prompt: bad-hands-5, ng_deepnegative_v1_75t,  EasyNegative
+Steps: 25, Sampler: DPM++ 2M Karras, CFG scale: 8, Seed: 4204178712, Size: 512x704, Model hash: 30953ab0de, Model: meinamix_meinaV8, Clip skip: 2, ENSD: 31337
+```
+</details>
 
