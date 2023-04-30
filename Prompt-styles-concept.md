@@ -44,7 +44,7 @@
   - fox tail
   - wolf tail
 
-## Figures
+## Figures - Стилизация под аниме фигуры
 
 Про все типы фигурок можно почитать в [types anime figures 1] и [types anime figures 2]
 
