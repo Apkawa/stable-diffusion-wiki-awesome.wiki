@@ -2,8 +2,11 @@
 
 # Детализация
 
-* `detailed illustration, masterpiece, best quality, illustration, extremely detailed, detailed face and eyes` - мастерпися
+Обычно пользуюсь этим
+
 * `detailed illustration, detailed face and eyes` - укороченный вариант писи
+* `detailed illustration, masterpiece, best quality, illustration, extremely detailed, detailed face and eyes` - мастерпися
+* ...
 
 # Кадрирование и угол
 
@@ -131,6 +134,7 @@ Steps: 25, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2870908314, Size: 704x5
 * [types anime figures 1]
 * [types anime figures 2]
 * [Stable Diffusion Prompt Book From OpenArt 11-13.pdf](https://cdn.openart.ai/assets/Stable%20Diffusion%20Prompt%20Book%20From%20OpenArt%2011-13.pdf)
+* [SD prompt guide](https://stable-diffusion-art.com/prompt-guide/]
 
 
 
