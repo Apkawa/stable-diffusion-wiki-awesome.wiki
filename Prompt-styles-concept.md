@@ -6,22 +6,26 @@
 
 * `detailed illustration, detailed face and eyes` - укороченный вариант писи
 * `detailed illustration, masterpiece, best quality, illustration, extremely detailed, detailed face and eyes` - мастерпися
-* ...
+* `ink, sketch, ray tracing, diffuse reflections, manga`
 
 # Кадрирование и угол
 
-Кадр
+### Кадр
 
 * `portrait`
 * `full body`
 * `medium shot` 
 
-Угол
+### Угол
 
 * `pov`
 * `from above` / `from below` - вид сверху / снизу
 * `from behind` / `from side` / `from front`|`front` - сзади, сбоку, спереди (устаревший таг, но нейросети срабатывают)
 
+### Размытие фона
+
+* `tilt shift`
+* `bokeh`
 
 ## Ссылки
 
