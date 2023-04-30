@@ -25,6 +25,7 @@
 * [danbooru image_composition](https://danbooru.donmai.us/wiki_pages/tag_group%3Aimage_composition)
 * [/r/StableDiffusion post](https://www.reddit.com/r/StableDiffusion/comments/y46k9t/describing_anglesperspectiveetc_if_you_have_any/)
 * [wiki: camera angle](https://en.wikipedia.org/wiki/Camera_angle)
+* [wiki: shot](https://en.wikipedia.org/wiki/Shot_(filmmaking))
 
 # Anime
 
