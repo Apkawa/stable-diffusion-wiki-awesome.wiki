@@ -1,6 +1,48 @@
 Шпаргалка по стилям и концепциям. Без лор и моделей
 
+# Детализация
+
+* `detailed illustration, masterpiece, best quality, illustration, extremely detailed, detailed face and eyes` - мастерпися
+* `detailed illustration, detailed face and eyes` - укороченный вариант писи
+
+# Кадрирование и угол
+
+Кадр
+
+* `portrait`
+* `full body`
+* `medium shot` 
+
+Угол
+
+* `pov`
+* `from above` / `from below` - вид сверху / снизу
+* `from behind` / `from side` / `from front`|`front` - сзади, сбоку, спереди (устаревший таг, но нейросети срабатывают)
+
+
+## Ссылки
+
+* [danbooru image_composition](https://danbooru.donmai.us/wiki_pages/tag_group%3Aimage_composition)
+* [/r/StableDiffusion post](https://www.reddit.com/r/StableDiffusion/comments/y46k9t/describing_anglesperspectiveetc_if_you_have_any/)
+* [wiki: camera angle](https://en.wikipedia.org/wiki/Camera_angle)
+
 # Anime
+
+## Части тела
+
+Примеры промптов приводить не буду, курите [danbooru tag_groups](https://danbooru.donmai.us/wiki_pages/tag_groups)
+
+Из часто используемого:
+
+* [hair](https://danbooru.donmai.us/wiki_pages/tag_group%3Ahair_styles)
+  - short hair
+  - long hair
+* [ears](https://danbooru.donmai.us/wiki_pages/tag_group%3Aears_tags)
+  - fox ears
+  - wolf ears
+* [tails](https://danbooru.donmai.us/wiki_pages/tag_group%3Atail)
+  - fox tail
+  - wolf tail
 
 ## Figures
 
@@ -8,8 +50,6 @@
 
 <details>
 <summary>SPOILER</summary>
-
-
 
 
 * `3d model, figure,character doll` - рисует в стиле кукол 
