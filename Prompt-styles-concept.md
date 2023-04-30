@@ -21,7 +21,7 @@
 * `pov`
 * `from above` / `from below` - вид сверху / снизу
 * `from behind` / `from side` / `from front`|`front` - сзади, сбоку, спереди (устаревший таг, но нейросети срабатывают)
-
+* `Worm's Eye View` - взгляд как бы из под земли
 ### Размытие фона
 
 * `tilt shift`
