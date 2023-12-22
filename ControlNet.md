@@ -8,9 +8,8 @@
 2) Скачиваем модели https://huggingface.co/lllyasviel/ControlNet-v1-1/ и кладем  в папку `stable-diffusion-webui\extensions\sd-webui-controlnet\models`, только `*.pth`
 3) Скачиваем адаптеры https://huggingface.co/TencentARC/T2I-Adapter и кладем в ту же папку, только `*.pth`
 
-## Основные возможности
 
-### Openpose
+## Openpose
 
 #### Редактирование поз
 
@@ -19,6 +18,9 @@
 * [posex](https://github.com/hnmr293/posex) - нет возможности создать позу по картинке, нет дублирования
 * https://posemy.art/
 
+## IP-Adapter
+
+* https://habr.com/ru/articles/771500/
 
 ### ...
 
