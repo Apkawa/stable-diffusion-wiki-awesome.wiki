@@ -115,3 +115,13 @@ Place this query in the main subject place of the string, after "stunning" but b
 * Бот запоминает контекст и в следующий промпт может вставить промпт из предыдущего
 
 
+# Сайты с галереей промптов
+
+* https://civitai.com/images
+* https://aibooru.online/posts
+* https://prompthero.com/
+* https://openart.ai/discovery
+* https://github.com/krea-ai/open-prompts
+* https://www.ptsearch.info/home/
+* https://publicprompts.art/
+* https://pornworks.ai/ru/gallery
