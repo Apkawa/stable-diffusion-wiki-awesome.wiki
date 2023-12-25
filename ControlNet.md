@@ -20,8 +20,12 @@
 
 * https://habr.com/ru/articles/771500/
 
+
 ### ...
 
+## Делаем скрытый текст
+
+* https://takin.ai/learn/generate-images-with-hidden-text-using-stable-diffusion-and-controlnet
 
 ## Ссылки
 
