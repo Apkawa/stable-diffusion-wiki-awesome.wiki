@@ -92,7 +92,7 @@ Steps: 5, Sampler: LCM, CFG scale: 1, Seed: 1547531171, Size: 1024x1024, Model h
 
 # SDXL Turbo
 
-Особняком стоит новая модель от stabilityai
+Особняком стоит новая модель от stabilityai которая вышла 2023-11-28
 
 https://stable-diffusion-art.com/sdxl-turbo/
 
@@ -107,7 +107,7 @@ Steps: 1, Sampler: DPM++ 2M Karras, CFG scale: 1, Seed: 1547531171, Size: 512x51
 
 * 512x512 - 2.4 sec
 * 1024x1024 (c мутантами) - 3.4 sec
-* 512 -> 1024 - 4.5 sec
+* 512 -> 1024 - 5.5 sec
 
-
+Сама модель весьма ограниченная в использовании, но показывает то что в целом уже возможна генерация в реальном времени
 
