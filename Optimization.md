@@ -43,9 +43,10 @@ cute pig walking on grass, sunlight, happy, tilt shift, masterpiece, 4k, 8k, pho
 Steps: 5, Sampler: LCM, CFG scale: 1, Seed: 1547531171, Size: 512x512, Model hash: 6ce0161689, Model: v1-5-pruned-emaonly, VAE hash: 600345c503, VAE: vae-ft-mse-840000-ema-pruned.vae.safetensors, Clip skip: 2, Template: "cute pig walking on grass, sunlight, happy, tilt shift, masterpiece, 4k, 8k, photorealistic, detailed, high quality, <lora:lcm_lora_sd15:1.0>", Lora hashes: "lcm_lora_sd15: aaebf6360f7d", Version: v1.7.0
 ```
 
-* 512х512 2.5 sec.
-* 1024x1024 6.9 sec
+* 512х512 - 2.5 sec.
 * 512 -> 1024 Hires fix - 10.0 sec
+* 1024x1024 - 6.9 sec (с мутантами)
+
 
 ## LCM SDXL
 
@@ -68,7 +69,10 @@ Steps: 7, Sampler: LCM, CFG scale: 1.5, Seed: 1547531171, Size: 1024x1024, Model
 
 # [Kohya Hires.fix](https://github.com/wcde/sd-webui-kohya-hiresfix)
 
-Решение проблемы с разрешениями больше чем разрешение модели (фиксит мутантов)
+* https://www.youtube.com/watch?v=SbgMwHDXthU
+
+
+Решение проблемы с разрешением которые больше чем разрешение модели (фиксит мутантов).
 
 Изображение конечно другое, по сути нужно перебирать в другом разрешении
 
