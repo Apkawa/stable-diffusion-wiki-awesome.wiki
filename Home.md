@@ -16,8 +16,10 @@
 
 ## Сайты с галереей промптов
 
+
 * https://majinai.art/ - можно фильтровать в разрезе конкретной модели
 * https://civitai.com/images - этот сайт не только место где можно скачать лору и модели, но и так же посмотреть галерею промптов
+* https://replicable.art/
 * [lexica.art](https://lexica.art/)   
 * [krea.ai](https://krea.ai/) 
 * [libraire.ai](https://libraire.ai/)  
