@@ -1,5 +1,7 @@
 Собираю сюда все ссылки
 
+# Гайды
+
 * [Составляем промпт для SD](https://teletype.in/@stablediffusion/artists_for_prompts)
 * [2ch /NAI/ Guide](https://rentry.org/2ch_nai_guide)
 * [Гайд по LoRA](https://rentry.org/2chAI_LoRA_Dreambooth_guide)
@@ -8,10 +10,36 @@
 * [ещё один гайд по апскейлу в Automatic](https://rentry.org/SD_upscale)
 * [Много ссылок. База данных по сбору и генерации контента (промпты, модели, обучение etc)](https://rentry.org/sdgoldmine)
 * https://rentry.co/sdg-link
+* [Tools and Resources for AI Art](https://pharmapsychotic.com/tools.html)
+
+
+Ссылки с форча:
+
+* New User Guide: https://rentry.org/voldy
+* VAE (Important): https://rentry.org/sdvae
+* Controlnet: https://rentry.org/dummycontrolnet
+* Animation: https://rentry.org/AnimAnon
+* Samplers: https://stable-diffusion-art.com/samplers/
+* A1111 Wiki: [github.com/AUTOMATIC1111/stable-diffusion-webui/wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki)
+* Link Hub: https://rentry.org/sdg-link
+* LoRa Training: https://github.com/derrian-distro/LoRA_Easy_Training_Scripts
+* Tags for prompting: https://danbooru.donmai.us/wiki_pages/tag_groups
+* Embeddings: https://rentry.org/embeddings
+* OP Pasta: https://rentry.org/degenpasta
+
+### Local install
+* Automatic1111: https://github.com/automatic1111/stable-diffusion-webui
+* ComfyUI (Node-based): https://rentry.org/comfyui
+* SD.Next (Automatic1111 fork): https://github.com/vladmandic/automatic
+* Mac: http://drawthings.ai/ (settings: all compute units, enable metal flash)
+* AMD GPU: https://rentry.org/sdg-link#amd-gpu
+* CPU: http://rentry.org/cputard
 
 ## Книжки
 
 * [Stable Diffusion Prompt Book From OpenArt 11-13.pdf](https://cdn.openart.ai/assets/Stable%20Diffusion%20Prompt%20Book%20From%20OpenArt%2011-13.pdf)
+* [A Traveler’s Guide to the Latent Space](https://sweet-hall-e72.notion.site/A-Traveler-s-Guide-to-the-Latent-Space-85efba7e5e6a40e5bd3cae980f30235f)
+*
 
 
 ## Сайты с галереей промптов
