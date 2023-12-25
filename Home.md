@@ -59,6 +59,15 @@
 
 * https://weirdwonderfulai.art/resources/disco-diffusion-70-plus-artist-studies/
 * https://weirdwonderfulai.art/resources/stable-diffusion-xl-sdxl-artist-study/
+* https://supagruen.github.io/StableDiffusion-CheatSheet
+* https://stablediffusion.fr/artists
+* https://decentralizedcreator.com/list-of-artists-supported-by-stable-diffusion
+* https://rentry.org/artists_sd-v1-4
+* https://rentry.org/faces-faces-faces
+* https://rentry.org/anime_and_titties
+* https://www.urania.ai/top-sd-artists
+* https://sgreens.notion.site/sgreens/4ca6f4e229e24da6845b6d49e6b08ae7
+* https://proximacentaurib.notion.site/e28a4f8d97724f14a784a538b8589e7d
 
 ## Списки нейронок
 
