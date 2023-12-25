@@ -50,7 +50,7 @@ Steps: 5, Sampler: LCM, CFG scale: 1, Seed: 1547531171, Size: 512x512, Model has
 
 ## LCM SDXL
 
-Наибольший буст получают SDXL модели
+Наибольший буст получают SDXL модели. **Не работает с SDXL Turbo**
 
 * Скачать лору https://huggingface.co/latent-consistency/lcm-lora-sdxl/blob/main/pytorch_lora_weights.safetensors
 * Sampling method: LCM
@@ -69,8 +69,9 @@ Steps: 7, Sampler: LCM, CFG scale: 1.5, Seed: 1547531171, Size: 1024x1024, Model
 
 # [Kohya Hires.fix](https://github.com/wcde/sd-webui-kohya-hiresfix)
 
-* https://www.youtube.com/watch?v=SbgMwHDXthU
+**Не работает с SDXL Turbo**
 
+* https://www.youtube.com/watch?v=SbgMwHDXthU
 
 Решение проблемы с разрешением которые больше чем разрешение модели (фиксит мутантов).
 
@@ -89,9 +90,24 @@ Steps: 5, Sampler: LCM, CFG scale: 1, Seed: 1547531171, Size: 1024x1024, Model h
 
 Для SDXL протестировать не удается, памяти не хватает, на более мощных видеокартах можно делать базовые 2048x2048.
 
+# SDXL Turbo
 
+Особняком стоит новая модель от stabilityai
 
+https://stable-diffusion-art.com/sdxl-turbo/
 
+На данный момент с ней не работают **LCM** и **Kohya Hires.fix** оптимизации, но и без них довольно быстро работает
+
+![image](https://github.com/Apkawa/stable-diffusion-wiki-awesome/assets/16043/0ba9c00e-8313-419a-964c-6ecdd257eed8)
+
+```
+cute pig walking on grass, sunlight, happy, tilt shift, masterpiece, 4k, 8k, photorealistic, detailed, high quality
+Steps: 1, Sampler: DPM++ 2M Karras, CFG scale: 1, Seed: 1547531171, Size: 512x512, Model hash: e869ac7d69, Model: sd_xl_turbo_1.0_fp16, Clip skip: 2, Template: "cute pig walking on grass, sunlight, happy, tilt shift, masterpiece, 4k, 8k, photorealistic, detailed, high quality ", Version: v1.7.0
+```
+
+* 512x512 - 2.4 sec
+* 1024x1024 (c мутантами) - 3.4 sec
+* 512 -> 1024 - 4.5 sec
 
 
 
