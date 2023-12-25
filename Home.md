@@ -55,6 +55,10 @@
 * [prompthero.com](https://prompthero.com/)
 * [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
 
+# Сайты с галереей художников и стилей
+
+* https://weirdwonderfulai.art/resources/disco-diffusion-70-plus-artist-studies/
+* https://weirdwonderfulai.art/resources/stable-diffusion-xl-sdxl-artist-study/
 
 ## Списки нейронок
 
