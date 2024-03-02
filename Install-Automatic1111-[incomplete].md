@@ -6,7 +6,7 @@
 For 3060 i choosed:
 
 * a1111==1.8.0
-* pytorch==2.1.8
+* pytorch==2.1.2
 * CUDA==11.8
 * nvidia==550
 
@@ -106,7 +106,7 @@ https://gist.github.com/Apkawa/2e1cbeced22135b2a8bad9d230f4e70c
 
 ### Install pytorch and xformers
 
-for a1111==1.8.0 last supported pytorch version 2.1.1 (
+for a1111==1.8.0 last supported pytorch version 2.1.2 
 
 * latest https://pytorch.org/get-started/locally/  \
 `pip3 install -U torch torchvision torchaudio xformers --index-url https://download.pytorch.org/whl/cu118`
@@ -142,7 +142,7 @@ A: `export COMMANDLINE_ARGS="--listen --enable-insecure-extension-access"`
 Q: Huge memory leaks \
 A: Install `tcmalloc`.  for ubuntu - `apt install libtcmalloc-minimal4`. See https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/6722
 
-Q: `./webui.sh: line 292: 18311 Segmentation fault      (core dumped)` after load model
+Q: `./webui.sh: line 292: 18311 Segmentation fault      (core dumped)` after load model \
 A: Check a1111 supported torch version, pin torch version https://pytorch.org/get-started/previous-versions/
 
 https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings
