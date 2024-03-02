@@ -13,7 +13,7 @@ medvram, lowvram, medvram-sdxl, precision full, no half, no half vae, attention_
 
 # Установка
 
-гайд [Install-Automatic1111](Install-Automatic1111) вполне подходит для форка, основные отличия только в том что нужно клонировать репозиторий форка
+гайд [Install-Automatic1111](Install-Automatic1111) вполне подходит, основные отличия только в том что нужно клонировать репозиторий форка
 
 ```
 git clone https://github.com/lllyasviel/stable-diffusion-webui-forge.git
