@@ -87,13 +87,38 @@ nvcc -V
 https://gist.github.com/Apkawa/2e1cbeced22135b2a8bad9d230f4e70c
 
 
-# Installation
+# Install A1111
+
+## Pull source code
 
 1. `git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui`
 2. `cd stable-diffusion-webui`
-3. rename copied files to `nai.*`, like:
-4. `./webui.sh`
+3. `git checkout v1.8.0`
 
+## Prepare venv
+
+* Init venv \
+`python3 -m venv ./venv`
+
+* Enter venv
+`source ./venv/bin/activate`
+
+### Install latest torch version
+
+* latest https://pytorch.org/get-started/locally/  \
+`pip3 install -U torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118`
+* pin version https://pytorch.org/get-started/previous-versions/ \
+ pytorch=2.1.2 \
+`pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118`
+
+### Install xformers
+1) Install 
+  * Latest  
+```
+pip3 install -U xformers --index-url https://download.pytorch.org/whl/cu118
+```
+  * Add `xformers` package into torch installation
+2) add `XFORMERS_PACKAGE='xformers==0.0.22.dev543'` into `webui-user.sh`
 
 
 # FAQ:
