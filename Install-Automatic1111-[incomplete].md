@@ -106,18 +106,17 @@ https://gist.github.com/Apkawa/2e1cbeced22135b2a8bad9d230f4e70c
 
 ### Install pytorch and xformers
 
-for a1111==1.8.0 last supported pytorch version 2.1.2 
+for a1111==1.8.0 support pytorch version 2.1.2 
 
-* latest https://pytorch.org/get-started/locally/  \
-`pip3 install -U torch torchvision torchaudio xformers --index-url https://download.pytorch.org/whl/cu118`
-* pin version https://pytorch.org/get-started/previous-versions/ \
- pytorch=2.1.2 \
-`pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 xformers --index-url https://download.pytorch.org/whl/cu118`
+* get specific version from https://pytorch.org/get-started/previous-versions/ 
+```
+pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 xformers --index-url https://download.pytorch.org/whl/cu118
+```
 
 * check installed xformers version `pip show xformers` and get version
 * enable xformers, add to `webui-user.sh` after `COMMANDLINE_ARGS=`
 ```
-XFORMERS_PACKAGE='xformers==0.0.24+cu118'
+XFORMERS_PACKAGE='xformers==0.0.23.post1+cu118'
 export  COMMANDLINE_ARGS="$COMMANDLINE_ARGS  --xformers"
 ```
 
