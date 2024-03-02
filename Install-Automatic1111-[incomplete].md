@@ -102,23 +102,22 @@ https://gist.github.com/Apkawa/2e1cbeced22135b2a8bad9d230f4e70c
 
 * Enter venv
 `source ./venv/bin/activate`
+* install 'pip install accelerate`
 
-### Install latest torch version
+### Install pytorch and xformers
 
 * latest https://pytorch.org/get-started/locally/  \
-`pip3 install -U torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118`
+`pip3 install -U torch torchvision torchaudio xformers --index-url https://download.pytorch.org/whl/cu118`
 * pin version https://pytorch.org/get-started/previous-versions/ \
  pytorch=2.1.2 \
-`pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118`
+`pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 xformers --index-url https://download.pytorch.org/whl/cu118`
 
-### Install xformers
-1) Install 
-  * Latest  
+* check installed xformers version `pip show xformers` and get version
+* enable xformers, add to `webui-user.sh` after `COMMANDLINE_ARGS=`
 ```
-pip3 install -U xformers --index-url https://download.pytorch.org/whl/cu118
+XFORMERS_PACKAGE='xformers==0.0.24+cu118'
+export  COMMANDLINE_ARGS="$COMMANDLINE_ARGS  --xformers"
 ```
-  * Add `xformers` package into torch installation
-2) add `XFORMERS_PACKAGE='xformers==0.0.22.dev543'` into `webui-user.sh`
 
 
 # FAQ:
