@@ -21,6 +21,23 @@
 * нельзя выбрать несколько тем и стилей одновременно в интерфейсе
 * нет генерации сложного промпта средствами AI
 
+# [Dynamic Prompts](https://github.com/adieyal/sd-dynamic-prompts?tab=readme-ov-file#magic-prompt)
+
+Вошло в подборку по причине того что в нем появилась опция `Magic Prompt` которая используя загружаемые модели генерирует промпты используя начальную затравку. Есть галочка `I'm feeling lucky` - включает режим удачи, по настоящему разные промпты
+
+Так же можно комбинировать ключевые слова различными способами
+
+**Плюсы**
+
+* Большой выбор моделей
+* Гибкость
+
+**Минусы**
+
+* Не однокнопочный, нужно разбираться, но можно использовать и в режиме удачи
+
+
+
 # [promptgen](https://github.com/AUTOMATIC1111/stable-diffusion-webui-promptgen)
 
 Тут все просто, пишем описание на английском, модель добивает наш промпт дополнительными словами.
@@ -41,12 +58,12 @@
 
 (TODO расширить, понять какой из двух вилдкартов круче)
 
-* [prompts](https://github.com/adieyal/sd-dynamic-prompts)
-* [wildcards](https://github.com/AUTOMATIC1111/stable-diffusion-webui-wildcards)
+* [dynamic prompts](https://github.com/adieyal/sd-dynamic-prompts)
+* [wildcards](https://github.com/AUTOMATIC1111/stable-diffusion-webui-wildcards) --  Устарело
 
 Можно использовать как шорткаты для каких то концептов, так и для рандомизации.
 
-Списки
+**Готовые наборы списков:**
 
 * https://rentry.org/NAIwildcards
 * https://github.com/themartiantourist/Wildcards-for-SD/tree/main/Wildcards
