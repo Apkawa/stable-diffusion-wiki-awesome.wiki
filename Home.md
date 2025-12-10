@@ -1,4 +1,16 @@
-Собираю сюда все ссылки
+# Обновления
+
+## 2025
+
+* Image
+  * [Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) - доступная модель которая работает на картошке
+  * [Flux-2](https://flux2.io/) для бояр c 24гб vram
+* Video
+  * [WAN 2.2](https://github.com/Wan-Video/Wan2.2) - видеомодель, тоже доступная.
+
+
+
+
 
 # Гайды
 
