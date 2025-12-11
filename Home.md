@@ -8,6 +8,9 @@
 * Video
   * [WAN 2.2](https://github.com/Wan-Video/Wan2.2) - видеомодель, тоже доступная.
 
+* Speedups
+  * [SageAttention](https://github.com/thu-ml/SageAttention) - ускорение генерации на 30-50%
+
 
 
 
