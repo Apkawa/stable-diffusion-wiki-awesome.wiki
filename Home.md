@@ -3,8 +3,11 @@
 ## 2025
 
 * Image
-  * [Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) - доступная модель которая работает на картошке
+  * [Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) - доступная быстрая модель которая работает на картошке и умеет в контекст
   * [Flux-2](https://flux2.io/) для бояр c 24гб vram
+  * [Qwen Image](https://huggingface.co/Qwen/Qwen-Image) - тяжелая модель для бояр
+  * [Qwen Image Edit](https://huggingface.co/Qwen/Qwen-Image-Edit) - модель для редактирования или создания изображений, понимает контекст того что ты хочешь сделать, например взять персонажа из фото и что то сделать с ним или перенести куда то.
+  * [Qwen Image Edit 2509](https://huggingface.co/Qwen/Qwen-Image-Edit-2509) - обновление модели для работы с несколькими входными изображениями
 * Video
   * [WAN 2.2](https://github.com/Wan-Video/Wan2.2) - видеомодель, тоже доступная.
 
