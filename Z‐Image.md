@@ -36,6 +36,21 @@ GGUF text encoder : https://huggingface.co/unsloth/Qwen3-4B-GGUF/tree/main
 
 Без оптимизаций - 27 секунд для 8 шагов.
 
+## Настройки
+
+Steps - 8 (можно использовать 4 для прототипирования)
+CFG - 1
+Sampler\Scheduler - Euler a\beta или dpmpp_sde\ddim_uniform (для этого семплера можно поставить Step=4-5 почти без потери качества)
+AuraFlow Shift - 3 
+
+У модели есть проблема вариативности при разных зернах.
+решается различными методами
+
+1) AuraFlow Shift - 7
+2) Используем дополнительную ноду KSampler с Step=1 и CFG=0, выход ноды передаем на вход уже в основную ноду, по сути генерируем заготовку изображения
+3) 
+https://www.youtube.com/watch?v=zMAnWBytkZI
+
 ## Промптинг
 
 Промпт можно писать и в стиле sdxl и с использованием натурального языка, в том числе русский, китайский.
@@ -79,3 +94,8 @@ A beige keyboard with gray keys is located in front of the monitor, and part of 
 Остальные примеры можно посмотреть на [civitai](https://civitai.com/search/images?sortBy=images_v6&baseModel=ZImageTurbo)
 
 Так же хорошей рабочей идеей является улучшение промпта в чатботе для прописывания сцены и генерации в z-image
+
+## Выводы
+
+Данная модель по сути заменяет sdxl и даже sd1.5, т.к. при сходном объеме и скорости дает высокое качество промптинга уровня flux и qwen
+Ждем выпуска base и edit версий
