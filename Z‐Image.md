@@ -34,7 +34,7 @@
 FP8 model : https://huggingface.co/T5B/Z-Image-Turbo-FP8/blob/main/z-image-turbo-fp8-e4m3fn.safetensors
 GGUF text encoder : https://huggingface.co/unsloth/Qwen3-4B-GGUF/tree/main
 
-Без оптимизаций - 27 секунд для 8 шагов.
+Без оптимизаций - 27-35 секунд для 8 шагов, 12-15 секунд для 4 шагов
 
 ## Настройки
 
@@ -93,9 +93,15 @@ A beige keyboard with gray keys is located in front of the monitor, and part of 
 
 Остальные примеры можно посмотреть на [civitai](https://civitai.com/search/images?sortBy=images_v6&baseModel=ZImageTurbo)
 
-Так же хорошей рабочей идеей является улучшение промпта в чатботе для прописывания сцены и генерации в z-image
+
+Так же хорошей рабочей идеей является улучшение промпта в чатботе (qwen, deepseek) для прописывания сцены и генерации в z-image
 
 ## Выводы
 
 Данная модель по сути заменяет sdxl и даже sd1.5, т.к. при сходном объеме и скорости дает высокое качество промптинга уровня flux и qwen
 Ждем выпуска base и edit версий
+
+
+# Links
+
+* [Z-Image-Turbo Prompting Guide.md](https://gist.github.com/illuminatianon/c42f8e57f1e3ebf037dd58043da9de32)
