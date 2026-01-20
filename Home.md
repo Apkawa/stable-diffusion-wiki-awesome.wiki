@@ -1,5 +1,10 @@
 # Обновления
 
+## 2026
+
+* Image
+  * [Flux-2 Klein](https://bfl.ai/models/flux-2-klein) - Довольно быстрая модель c редактированием, разделены на 9b и 4b. Умеет в текст, довольно хорошее редактирование которое не занимает долго времени. Qwen-Image-Edit можно удалять
+
 ## 2025
 
 * Image
@@ -10,6 +15,7 @@
   * [Qwen Image Edit 2509](https://huggingface.co/Qwen/Qwen-Image-Edit-2509) - обновление модели для работы с несколькими входными изображениями
 * Video
   * [WAN 2.2](https://github.com/Wan-Video/Wan2.2) - видеомодель, тоже доступная.
+  * [LTX-2](https://huggingface.co/Lightricks/LTX-2) - доступная видео модель с генерацией/синхронизацией аудио.
 
 * Speedups
   * [SageAttention](https://github.com/thu-ml/SageAttention) - ускорение генерации на 30-50%
