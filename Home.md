@@ -72,11 +72,7 @@
 
 * https://majinai.art/ - можно фильтровать в разрезе конкретной модели
 * https://civitai.com/images - этот сайт не только место где можно скачать лору и модели, но и так же посмотреть галерею промптов
-* https://replicable.art/
 * [lexica.art](https://lexica.art/)   
-* [krea.ai](https://krea.ai/) 
-* [libraire.ai](https://libraire.ai/)  
-* [promptart.labml.ai](https://promptart.labml.ai/feed)
 * [prompthero.com](https://prompthero.com/)
 * [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
 
@@ -93,6 +89,11 @@
 * https://www.urania.ai/top-sd-artists
 * https://sgreens.notion.site/sgreens/4ca6f4e229e24da6845b6d49e6b08ae7
 * https://proximacentaurib.notion.site/e28a4f8d97724f14a784a538b8589e7d
+* https://promptmania.site/ --- [reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppouf5/i_made_this_promptbuilder_for_zimagefluxnanobanana/)
+* https://choppu.github.io/prompt-base/   --- [reddit](https://www.reddit.com/r/StableDiffusion/comments/1pt2ncf/promptbase_yet_another_prompt_manager_opensource/)
+* https://github.com/BesianSherifaj-AI/camera-prompts  ---  [reddit](https://www.reddit.com/r/StableDiffusion/comments/1pcgsen/comprehensive_camera_shot_prompts_html/)
+
+
 
 ## Списки нейронок
 
