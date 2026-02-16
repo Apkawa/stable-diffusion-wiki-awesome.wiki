@@ -67,13 +67,23 @@
 *
 
 
-## Сайты с галереей промптов
+## Где искать модели
 
+* https://civitai.com/models
+* [civitaiarchive.com](http://civitaiarchive.com/) - поиск удаленных моделей с цивита
+* https://huggingface.co/
+* https://tensor.art/
+
+
+## Сайты с галереей промптов для вдохновения
 
 * https://majinai.art/ - можно фильтровать в разрезе конкретной модели
 * https://civitai.com/images - этот сайт не только место где можно скачать лору и модели, но и так же посмотреть галерею промптов
 * [lexica.art](https://lexica.art/)   
 * [prompthero.com](https://prompthero.com/)
+* https://www.shakker.ai/
+* https://pixai.art/en
+
 * [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
 
 # Сайты с галереей художников и стилей
