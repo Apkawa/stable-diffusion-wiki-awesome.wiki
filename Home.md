@@ -84,6 +84,11 @@
 * https://www.shakker.ai/
 * https://pixai.art/en
 
+## Сайты с галереей без промптов, для вдохновения + использовать WD14 или еще какой то теггер.
+
+* https://www.deviantart.com/ - 
+* https://www.pixiv.net/en/
+
 * [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
 
 # Сайты с галереей художников и стилей
