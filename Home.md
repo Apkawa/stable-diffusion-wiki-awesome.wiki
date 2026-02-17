@@ -111,6 +111,7 @@
 * https://promptmania.site/ --- [reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppouf5/i_made_this_promptbuilder_for_zimagefluxnanobanana/)
 * https://choppu.github.io/prompt-base/   --- [reddit](https://www.reddit.com/r/StableDiffusion/comments/1pt2ncf/promptbase_yet_another_prompt_manager_opensource/)
 * https://github.com/BesianSherifaj-AI/camera-prompts  ---  [reddit](https://www.reddit.com/r/StableDiffusion/comments/1pcgsen/comprehensive_camera_shot_prompts_html/)
+* https://github.com/ThetaCursed/Anima-Style-Explorer [reddit](https://www.reddit.com/r/StableDiffusion/comments/1r75dhy/anima_2b_style_explorer_now_has_5000_danbooru/)
 
 
 
