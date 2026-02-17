@@ -88,6 +88,10 @@
 
 * https://www.deviantart.com/ - 
 * https://www.pixiv.net/en/
+* https://www.behance.net/
+* http://artstation.com/
+* https://www.newgrounds.com/art
+* https://dribbble.com/
 
 * [на reddit /r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/?f=flair_name%3A%22Prompt%20Included%22) 
 
